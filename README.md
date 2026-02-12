@@ -1,2 +1,11 @@
 # Professional-Drone-Certification
 A drone, often referred to as an unmanned aerial vehicle (UAV), is a sophisticated flying machine that operates without a human pilot on board. These devices are equipped with various technologies, including cameras, sensors, and GPS systems, allowing them to perform a wide range of tasks. 
+What jobs can I get after a drone course?
+
+After completing a drone course, individuals can explore a variety of career opportunities that leverage their skills and knowledge in unmanned aerial vehicle operation. One of the most significant advantages of obtaining a Professional Drone Certification is the ability to enter fields such as aerial photography and videography, where professionals capture stunning visuals for real estate, events, and marketing campaigns. Additionally, industries like agriculture are increasingly utilising drone technology for crop monitoring, precision farming, and surveying, allowing certified operators to contribute to enhanced agricultural practices and yield optimisation.
+
+Moreover, the construction and infrastructure sectors are also in need of certified drone operators to conduct site surveys, monitor progress, and perform inspections. Drones equipped with advanced imaging technology can provide detailed aerial views that are invaluable for project management and safety assessments. Furthermore, the public safety sector, including law enforcement and firefighting, is increasingly incorporating drones for surveillance, search and rescue operations, and disaster response, creating a demand for skilled professionals who can operate these devices effectively and safely.
+
+In addition to these specific roles, the growing popularity of drone technology has led to the emergence of new job titles and opportunities in various sectors, including environmental monitoring, wildlife conservation, and even drone delivery services. As businesses and organisations continue to recognise the benefits of drone applications, the demand for individuals with a Professional Drone Certification is expected to rise, making it a promising pathway for those looking to establish a career in this innovative field. With the right training and certification, aspiring drone operators can position themselves at the forefront of this rapidly evolving industry.
+
+https://www.pracverse.com/courses
